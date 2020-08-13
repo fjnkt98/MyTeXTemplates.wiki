@@ -14,7 +14,7 @@ LaTeXの環境は以下のものを使用しています．
 ## 目次
 
 - [環境構築][]
-  - [TeXLiveのインストール][]
+  - [TeXLiveのインストール][install_texlive]
   - [VSCodeのインスト―ル][]
   - [VSCode拡張機能のインストール][]
   - [VSCodeの設定]
