@@ -13,12 +13,12 @@ LaTeXの環境は以下のものを使用しています．
 
 ## 目次
 
-- [環境構築][]
-  - [TeXLiveのインストール][install_texlive]
+- 環境構築
+  - [[TeXLiveのインストール|install_texlive]]
   - [VSCodeのインスト―ル][]
   - [VSCode拡張機能のインストール][]
   - [VSCodeの設定]
-- [文書作成の勘所][]
+- 文書作成の勘所
   - [LaTeXプロジェクトのフォルダ構成][]
   - [ファイルの命名規則][]
   - [latexmkrcの記述][]
