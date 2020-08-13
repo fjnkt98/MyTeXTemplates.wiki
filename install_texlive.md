@@ -129,4 +129,5 @@ tlmgrの詳しい使い方は[TeX Wiki](https://texwiki.texjp.org/?tlmgr)に記�
 TeXLive2019の記事ですが，手順はほぼ同じです．
 - [TeXLive 2019 のインストール](http://math.shinshu-u.ac.jp/~hanaki/beamer/installtex.html)  
 こちらの記事ではminimalスキームでインストールしたのち日本語化パッケージをインストールしています．こちらの方が最小構成にできますが，上級者向けと判断したので本記事ではbasicスキームを使ったインストールを行いました．
+- [TeX Liveガイド 2020](https://www.tug.org/texlive/doc/texlive-ja/texlive-ja.pdf)
 - [TEX Wiki/tlmgr](https://texwiki.texjp.org/?tlmgr)
