@@ -15,7 +15,7 @@ LaTeXの環境は以下のものを使用しています．
 
 - 環境構築
   - [[TeXLiveのインストール|install_texlive]]
-  - [VSCodeのインストール]
+  - [[VSCodeのインストール|install_vscode]]
 - 文書作成の勘所
   - [LaTeXプロジェクトのフォルダ構成][]
   - [ファイルの命名規則][]
