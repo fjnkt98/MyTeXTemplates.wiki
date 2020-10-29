@@ -40,24 +40,19 @@ LaTeX Workshopのコンパイル設定はJSONファイルに追記する形で�
 ```json
 "latex-workshop.latex.tools": [
   {
-    "name":"ptex2pdf(uplatex)",
-    "command":"ptex2pdf",
-    "args":[
-      "-l",
-      "-u",
-      "-ot",
-      "-kanji=utf8",
-      "-synctex=1",
-      "-interaction=batchmode",
-      "%DOC%",
-    ]
+    "name": "latexmk",
+    "command": "latexmk",
+    "args": [
+        "-interaction=batchmode",
+        "%DOC%"
+    ],
   }
 ],
 "latex-workshop.latex.recipes": [
   {
-    "name":"ptex2pdf(uplatex)",
-    "tools":[
-      "ptex2pdf(uplatex)",
+    "name": "latexmk ",
+    "tools": [
+      "latexmk"
     ]
   }
 ],
@@ -75,26 +70,29 @@ LaTeX Workshopのコンパイル設定はJSONファイルに追記する形で�
 }
 ```
 
-この設定により，`ptex2pdf`ツールを使用したuplatexエンジンによるコンパイルが可能になります．
+この設定により，`latexmk`を使用したuplatex+dvipdfmxエンジンによるコンパイルが可能になります．
 
 LaTeX Workshopでは，コンパイルに使うツール及びそれに与えるオプションを設定する`latex-workshop.latex.tools`と，`tools`を使ってコンパイルを行うシーケンスを設定する`latex-workshop.latex.recipes`の2つの項目を設定する必要があります．
 
-上の例では`latex-workshop.latex.tools`にて`ptex2pdf`を使用したコンパイルの設定を行っています．設定したツールには「`ptex2pdf(uplatex)`」という名前を付けています．
+上の例では`latex-workshop.latex.tools`にて`latexmk`を使用したコンパイルの設定を行っています．設定したツールには「`latexmk`」という名前を付けています．
 
-また，`latex-workshop.latex.recipes`では単純に，`tools`で設定したツールを1回だけ使ってコンパイルするように設定しています．レシピの名前はツールと同様，「`ptex2pdf(uplatex)`」にしています．
-
-因みに，`recipes`で2回コンパイルするように設定すると，一度のコンパイルで図表の番号が一気に振られるようになります．
+また，`latex-workshop.latex.recipes`では単純に，`tools`で設定したツールを1回だけ使ってコンパイルするように設定しています．レシピの名前はツールと同様，「`latexmk`」にしています．
 
 ## コンパイルを行う
 
 設定が完了したので，早速コンパイルを行ってみましょう．適当な`.tex`ファイルを開きます．
 
 `.tex`ファイルを開いた状態で，`Ctrl+Shift+p`を押してVSCodeのコマンドパレットを開きます．  
-コマンドパレットに「latex」と入力すると，LaTeX Workshopのコマンドの候補が表示されるので，その中の「Build with recipes」を選択し，先ほど設定したレシピ(`ptex2pdf(uplatex)`)を選択します．
+コマンドパレットに「latex」と入力すると，LaTeX Workshopのコマンドの候補が表示されるので，その中の「Build with recipes」を選択し，先ほど設定したレシピ(`latexmk`)を選択します．
 
 ![コンパイル](https://github.com/fjnkt98/MyTeXTemplates/wiki/images/vscode_compile.png)
 
 設定が適切にされていれば，コンパイルが行われ，中間ファイルやPDFファイルが生成されます．
+
+もしくは，バージョン8.12.0から追加されたビルドアイコンをクリックすることでもコンパイルを実行することができます．
+この場合は，`latex-workshop.latex.recipes`に設定したレシピのうち，一番上に設定したレシピが実行されます．
+
+![ビルドアイコンによるビルド](https://github.com/fjnkt98/MyTeXTemplates/wiki/images/latex_workshop_build_icon.png)
 
 PDFファイルのプレビューもvSCode内で行うことができます．画面右上のプレビューボタンをクリックすると，画面が分割され，右側のタブにPDFが表示されます．
 
